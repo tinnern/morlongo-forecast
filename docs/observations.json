@@ -1,119 +1,38 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-07T10:01:42.558129+01:00",
+    "last_update": "2026-12-07T23:57:44.495360+01:00",
     "history_days": 30,
-    "observation_count": 82
+    "observation_count": 80
   },
   "current": {
-    "time": "2026-12-07T10:01:42.558129+01:00",
+    "time": "2026-12-07T23:57:44.495360+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
-      "temperature": 13.4,
+      "temperature": 12.3,
       "humidity": 41,
-      "pressure": 1033.4,
-      "time_utc": 1796633870
+      "pressure": 1033.3,
+      "time_utc": 1796683706
     },
     "outdoor": {
-      "temperature": 3.1,
-      "humidity": 66,
-      "time_utc": 1796633860
+      "temperature": 3,
+      "humidity": 65,
+      "time_utc": 1796683694
     },
     "rain": {
       "rain_1h": 0,
       "rain_24h": 0,
-      "time_utc": 1796633867
+      "time_utc": 1796683700
     },
     "wind": {
-      "wind_strength": 2,
-      "wind_angle": 112,
+      "wind_strength": 1,
+      "wind_angle": 55,
       "gust_strength": 5,
-      "gust_angle": 117,
-      "time_utc": 1796633867
+      "gust_angle": 71,
+      "time_utc": 1796683701
     }
   },
   "observations": [
-    {
-      "time": "2026-11-07T11:27:41.985434+01:00",
-      "station_name": "Morlongo 17 (Weather Station)",
-      "indoor": {
-        "temperature": 20.5,
-        "humidity": 48,
-        "pressure": 1023.4,
-        "time_utc": 1794047030
-      },
-      "outdoor": {
-        "temperature": 7.9,
-        "humidity": 93,
-        "time_utc": 1794047021
-      },
-      "rain": {
-        "rain_1h": null,
-        "rain_24h": null,
-        "time_utc": null
-      },
-      "wind": {
-        "wind_strength": 2,
-        "wind_angle": 127,
-        "gust_strength": 5,
-        "gust_angle": 165,
-        "time_utc": 1794047028
-      }
-    },
-    {
-      "time": "2026-11-07T17:39:07.160266+01:00",
-      "station_name": "Morlongo 17 (Weather Station)",
-      "indoor": {
-        "temperature": 20,
-        "humidity": 47,
-        "pressure": 1023.7,
-        "time_utc": 1794069443
-      },
-      "outdoor": {
-        "temperature": 7.1,
-        "humidity": 93,
-        "time_utc": 1794069425
-      },
-      "rain": {
-        "rain_1h": null,
-        "rain_24h": null,
-        "time_utc": null
-      },
-      "wind": {
-        "wind_strength": 1,
-        "wind_angle": 90,
-        "gust_strength": 5,
-        "gust_angle": 78,
-        "time_utc": 1794069438
-      }
-    },
-    {
-      "time": "2026-11-07T21:32:56.660575+01:00",
-      "station_name": "Morlongo 17 (Weather Station)",
-      "indoor": {
-        "temperature": 20.9,
-        "humidity": 46,
-        "pressure": 1024.9,
-        "time_utc": 1794083422
-      },
-      "outdoor": {
-        "temperature": 7.1,
-        "humidity": 93,
-        "time_utc": 1794083422
-      },
-      "rain": {
-        "rain_1h": 0.101,
-        "rain_24h": 0.1,
-        "time_utc": 1794083422
-      },
-      "wind": {
-        "wind_strength": 1,
-        "wind_angle": 49,
-        "gust_strength": 4,
-        "gust_angle": 90,
-        "time_utc": 1794083422
-      }
-    },
     {
       "time": "2026-11-08T01:00:16.950419+01:00",
       "station_name": "Morlongo 17 (Weather Station)",
@@ -2245,6 +2164,33 @@
         "gust_strength": 5,
         "gust_angle": 117,
         "time_utc": 1796633867
+      }
+    },
+    {
+      "time": "2026-12-07T23:57:44.495360+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 12.3,
+        "humidity": 41,
+        "pressure": 1033.3,
+        "time_utc": 1796683706
+      },
+      "outdoor": {
+        "temperature": 3,
+        "humidity": 65,
+        "time_utc": 1796683694
+      },
+      "rain": {
+        "rain_1h": 0,
+        "rain_24h": 0,
+        "time_utc": 1796683700
+      },
+      "wind": {
+        "wind_strength": 1,
+        "wind_angle": 55,
+        "gust_strength": 5,
+        "gust_angle": 71,
+        "time_utc": 1796683701
       }
     }
   ]
