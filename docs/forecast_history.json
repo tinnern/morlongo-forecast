@@ -1,170 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-10T09:19:42.666165+01:00"
+    "last_update": "2026-12-11T03:02:33.098601+01:00"
   },
   "hourly": [
-    {
-      "time": "2026-11-26T10:00:00",
-      "temperature": 7.9,
-      "raw_temperature": 8.2,
-      "rain": 0.0,
-      "humidity": 76.9,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T11:00:00",
-      "temperature": 9.3,
-      "raw_temperature": 9.8,
-      "rain": 0.0,
-      "humidity": 76.4,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T12:00:00",
-      "temperature": 10.7,
-      "raw_temperature": 11.0,
-      "rain": 0.0,
-      "humidity": 66.6,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T13:00:00",
-      "temperature": 11.5,
-      "raw_temperature": 11.6,
-      "rain": 0.0,
-      "humidity": 66.7,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T14:00:00",
-      "temperature": 11.9,
-      "raw_temperature": 11.9,
-      "rain": 0.0,
-      "humidity": 60.3,
-      "wind_speed": 2.4,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T15:00:00",
-      "temperature": 11.3,
-      "raw_temperature": 11.3,
-      "rain": 0.0,
-      "humidity": 62.6,
-      "wind_speed": 2.4,
-      "forecast_made": "2026-11-25T23:36:24.417396+01:00"
-    },
-    {
-      "time": "2026-11-26T16:00:00",
-      "temperature": 7.9,
-      "raw_temperature": 7.5,
-      "rain": 0.0,
-      "humidity": 82.6,
-      "wind_speed": 2.9,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T17:00:00",
-      "temperature": 7.0,
-      "raw_temperature": 6.3,
-      "rain": 0.0,
-      "humidity": 81.0,
-      "wind_speed": 3.1,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T18:00:00",
-      "temperature": 6.5,
-      "raw_temperature": 5.8,
-      "rain": 0.0,
-      "humidity": 82.0,
-      "wind_speed": 3.1,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T19:00:00",
-      "temperature": 6.3,
-      "raw_temperature": 5.6,
-      "rain": 0.0,
-      "humidity": 83.0,
-      "wind_speed": 3.1,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T20:00:00",
-      "temperature": 6.2,
-      "raw_temperature": 5.5,
-      "rain": 0.0,
-      "humidity": 84.0,
-      "wind_speed": 3.1,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T21:00:00",
-      "temperature": 6.0,
-      "raw_temperature": 5.3,
-      "rain": 0.0,
-      "humidity": 81.8,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T22:00:00",
-      "temperature": 5.7,
-      "raw_temperature": 5.0,
-      "rain": 0.0,
-      "humidity": 81.0,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-26T23:00:00",
-      "temperature": 5.5,
-      "raw_temperature": 4.9,
-      "rain": 0.0,
-      "humidity": 79.3,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-27T00:00:00",
-      "temperature": 5.5,
-      "raw_temperature": 4.9,
-      "rain": 0.0,
-      "humidity": 77.4,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-26T15:31:06.319389+01:00"
-    },
-    {
-      "time": "2026-11-27T01:00:00",
-      "temperature": 5.4,
-      "raw_temperature": 4.8,
-      "rain": 0.0,
-      "humidity": 79.4,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-27T00:21:45.657501+01:00"
-    },
-    {
-      "time": "2026-11-27T02:00:00",
-      "temperature": 5.2,
-      "raw_temperature": 4.6,
-      "rain": 0.0,
-      "humidity": 79.1,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-27T00:21:45.657501+01:00"
-    },
-    {
-      "time": "2026-11-27T03:00:00",
-      "temperature": 4.7,
-      "raw_temperature": 4.3,
-      "rain": 0.0,
-      "humidity": 79.0,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-11-27T00:21:45.657501+01:00"
-    },
     {
       "time": "2026-11-27T04:00:00",
       "temperature": 4.5,
@@ -3191,273 +3029,435 @@
     },
     {
       "time": "2026-12-11T04:00:00",
-      "temperature": 7.6,
-      "raw_temperature": 7.7,
+      "temperature": 7.1,
+      "raw_temperature": 6.7,
       "rain": 0.0,
-      "humidity": 67.1,
-      "wind_speed": 3.3,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 73.7,
+      "wind_speed": 3.4,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T05:00:00",
-      "temperature": 6.6,
-      "raw_temperature": 7.0,
+      "temperature": 6.8,
+      "raw_temperature": 6.9,
       "rain": 0.0,
-      "humidity": 68.7,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 68.0,
+      "wind_speed": 2.9,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T06:00:00",
-      "temperature": 6.7,
-      "raw_temperature": 7.2,
+      "temperature": 7.2,
+      "raw_temperature": 7.9,
       "rain": 0.0,
-      "humidity": 65.0,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 60.1,
+      "wind_speed": 2.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T07:00:00",
-      "temperature": 6.5,
-      "raw_temperature": 7.0,
+      "temperature": 6.6,
+      "raw_temperature": 7.5,
       "rain": 0.0,
-      "humidity": 63.7,
-      "wind_speed": 3.0,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 61.1,
+      "wind_speed": 2.8,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T08:00:00",
-      "temperature": 6.8,
-      "raw_temperature": 7.3,
+      "temperature": 6.9,
+      "raw_temperature": 7.0,
       "rain": 0.0,
-      "humidity": 56.3,
+      "humidity": 58.3,
       "wind_speed": 3.0,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T09:00:00",
-      "temperature": 7.8,
-      "raw_temperature": 8.3,
+      "temperature": 7.7,
+      "raw_temperature": 8.2,
       "rain": 0.0,
-      "humidity": 52.6,
+      "humidity": 55.4,
       "wind_speed": 3.0,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T10:00:00",
-      "temperature": 8.6,
-      "raw_temperature": 10.8,
+      "temperature": 8.7,
+      "raw_temperature": 9.4,
       "rain": 0.0,
-      "humidity": 51.6,
-      "wind_speed": 2.6,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 63.5,
+      "wind_speed": 2.2,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T11:00:00",
-      "temperature": 11.2,
-      "raw_temperature": 12.3,
+      "temperature": 10.9,
+      "raw_temperature": 11.2,
       "rain": 0.0,
-      "humidity": 45.1,
+      "humidity": 54.7,
       "wind_speed": 1.9,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T12:00:00",
-      "temperature": 12.6,
-      "raw_temperature": 13.1,
+      "temperature": 12.2,
+      "raw_temperature": 12.1,
       "rain": 0.0,
-      "humidity": 40.7,
-      "wind_speed": 2.0,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 47.3,
+      "wind_speed": 2.1,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T13:00:00",
       "temperature": 13.7,
-      "raw_temperature": 13.3,
+      "raw_temperature": 12.5,
       "rain": 0.0,
-      "humidity": 40.5,
-      "wind_speed": 2.1,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 46.0,
+      "wind_speed": 2.5,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T14:00:00",
-      "temperature": 13.4,
-      "raw_temperature": 13.2,
+      "temperature": 12.9,
+      "raw_temperature": 12.2,
       "rain": 0.0,
-      "humidity": 40.3,
-      "wind_speed": 2.6,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 45.5,
+      "wind_speed": 2.5,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T15:00:00",
-      "temperature": 12.7,
-      "raw_temperature": 12.1,
+      "temperature": 11.9,
+      "raw_temperature": 11.2,
       "rain": 0.0,
-      "humidity": 42.6,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 49.7,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T16:00:00",
-      "temperature": 10.5,
-      "raw_temperature": 10.0,
+      "temperature": 9.7,
+      "raw_temperature": 9.2,
       "rain": 0.0,
-      "humidity": 46.4,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 50.4,
+      "wind_speed": 2.3,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T17:00:00",
-      "temperature": 8.5,
-      "raw_temperature": 8.1,
+      "temperature": 8.2,
+      "raw_temperature": 7.7,
       "rain": 0.0,
-      "humidity": 47.7,
+      "humidity": 50.3,
       "wind_speed": 2.6,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T18:00:00",
-      "temperature": 7.3,
-      "raw_temperature": 7.1,
+      "temperature": 7.8,
+      "raw_temperature": 7.3,
       "rain": 0.0,
-      "humidity": 52.0,
+      "humidity": 55.9,
       "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T19:00:00",
-      "temperature": 7.1,
-      "raw_temperature": 6.9,
+      "temperature": 7.5,
+      "raw_temperature": 7.0,
       "rain": 0.0,
-      "humidity": 53.2,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 56.0,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T20:00:00",
-      "temperature": 6.8,
-      "raw_temperature": 6.5,
+      "temperature": 7.1,
+      "raw_temperature": 6.7,
       "rain": 0.0,
-      "humidity": 54.1,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 58.4,
+      "wind_speed": 2.5,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T21:00:00",
-      "temperature": 6.5,
-      "raw_temperature": 6.3,
+      "temperature": 6.7,
+      "raw_temperature": 6.2,
       "rain": 0.0,
-      "humidity": 54.4,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 56.7,
+      "wind_speed": 2.4,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T22:00:00",
-      "temperature": 5.9,
-      "raw_temperature": 5.9,
+      "temperature": 6.1,
+      "raw_temperature": 5.7,
       "rain": 0.0,
-      "humidity": 52.7,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 57.1,
+      "wind_speed": 2.4,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-11T23:00:00",
-      "temperature": 5.7,
-      "raw_temperature": 5.7,
+      "temperature": 6.0,
+      "raw_temperature": 5.6,
       "rain": 0.0,
-      "humidity": 53.5,
-      "wind_speed": 2.5,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 58.0,
+      "wind_speed": 2.4,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T00:00:00",
-      "temperature": 5.5,
-      "raw_temperature": 5.2,
+      "temperature": 5.7,
+      "raw_temperature": 5.4,
       "rain": 0.0,
-      "humidity": 56.0,
-      "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 55.2,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T01:00:00",
-      "temperature": 5.4,
-      "raw_temperature": 4.9,
+      "temperature": 6.0,
+      "raw_temperature": 5.3,
       "rain": 0.0,
-      "humidity": 57.1,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "humidity": 54.3,
+      "wind_speed": 3.0,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T02:00:00",
-      "temperature": 5.1,
+      "temperature": 5.4,
       "raw_temperature": 4.6,
-      "rain": 0.0,
-      "humidity": 55.8,
-      "wind_speed": 2.8,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
-    },
-    {
-      "time": "2026-12-12T03:00:00",
-      "temperature": 4.9,
-      "raw_temperature": 4.2,
       "rain": 0.0,
       "humidity": 56.0,
       "wind_speed": 3.3,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T03:00:00",
+      "temperature": 5.2,
+      "raw_temperature": 4.5,
+      "rain": 0.0,
+      "humidity": 51.1,
+      "wind_speed": 3.3,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T04:00:00",
-      "temperature": 4.9,
-      "raw_temperature": 4.2,
+      "temperature": 5.2,
+      "raw_temperature": 4.5,
       "rain": 0.0,
-      "humidity": 51.2,
+      "humidity": 52.2,
       "wind_speed": 3.2,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T05:00:00",
-      "temperature": 4.4,
-      "raw_temperature": 4.1,
+      "temperature": 4.7,
+      "raw_temperature": 4.3,
       "rain": 0.0,
-      "humidity": 51.5,
+      "humidity": 51.3,
       "wind_speed": 2.9,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T06:00:00",
       "temperature": 4.2,
       "raw_temperature": 3.9,
       "rain": 0.0,
-      "humidity": 51.3,
+      "humidity": 53.5,
       "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T07:00:00",
-      "temperature": 3.4,
-      "raw_temperature": 3.2,
+      "temperature": 3.6,
+      "raw_temperature": 3.3,
       "rain": 0.0,
-      "humidity": 55.6,
+      "humidity": 56.5,
       "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T08:00:00",
-      "temperature": 3.0,
-      "raw_temperature": 2.8,
+      "temperature": 3.2,
+      "raw_temperature": 3.0,
       "rain": 0.0,
-      "humidity": 56.3,
+      "humidity": 57.0,
       "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     },
     {
       "time": "2026-12-12T09:00:00",
-      "temperature": 3.9,
-      "raw_temperature": 3.8,
+      "temperature": 4.2,
+      "raw_temperature": 4.1,
       "rain": 0.0,
-      "humidity": 54.4,
+      "humidity": 54.0,
       "wind_speed": 2.7,
-      "forecast_made": "2026-12-10T09:19:42.666165+01:00"
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T10:00:00",
+      "temperature": 5.1,
+      "raw_temperature": 6.5,
+      "rain": 0.0,
+      "humidity": 54.7,
+      "wind_speed": 2.3,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T11:00:00",
+      "temperature": 6.7,
+      "raw_temperature": 7.8,
+      "rain": 0.0,
+      "humidity": 46.7,
+      "wind_speed": 1.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T12:00:00",
+      "temperature": 7.7,
+      "raw_temperature": 8.5,
+      "rain": 0.0,
+      "humidity": 42.9,
+      "wind_speed": 1.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T13:00:00",
+      "temperature": 8.6,
+      "raw_temperature": 9.1,
+      "rain": 0.0,
+      "humidity": 39.8,
+      "wind_speed": 1.9,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T14:00:00",
+      "temperature": 8.3,
+      "raw_temperature": 9.1,
+      "rain": 0.0,
+      "humidity": 39.4,
+      "wind_speed": 1.9,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T15:00:00",
+      "temperature": 7.8,
+      "raw_temperature": 8.4,
+      "rain": 0.0,
+      "humidity": 42.0,
+      "wind_speed": 1.9,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T16:00:00",
+      "temperature": 7.4,
+      "raw_temperature": 7.4,
+      "rain": 0.0,
+      "humidity": 54.7,
+      "wind_speed": 2.0,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T17:00:00",
+      "temperature": 6.0,
+      "raw_temperature": 5.7,
+      "rain": 0.0,
+      "humidity": 46.7,
+      "wind_speed": 2.5,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T18:00:00",
+      "temperature": 5.4,
+      "raw_temperature": 5.0,
+      "rain": 0.0,
+      "humidity": 49.2,
+      "wind_speed": 2.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T19:00:00",
+      "temperature": 5.0,
+      "raw_temperature": 4.6,
+      "rain": 0.0,
+      "humidity": 50.9,
+      "wind_speed": 2.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T20:00:00",
+      "temperature": 4.9,
+      "raw_temperature": 4.5,
+      "rain": 0.0,
+      "humidity": 52.5,
+      "wind_speed": 2.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T21:00:00",
+      "temperature": 4.6,
+      "raw_temperature": 4.2,
+      "rain": 0.0,
+      "humidity": 53.8,
+      "wind_speed": 2.7,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T22:00:00",
+      "temperature": 4.8,
+      "raw_temperature": 4.4,
+      "rain": 0.0,
+      "humidity": 52.0,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-12T23:00:00",
+      "temperature": 4.9,
+      "raw_temperature": 4.5,
+      "rain": 0.0,
+      "humidity": 50.9,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-13T00:00:00",
+      "temperature": 5.0,
+      "raw_temperature": 4.8,
+      "rain": 0.0,
+      "humidity": 49.2,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-13T01:00:00",
+      "temperature": 5.0,
+      "raw_temperature": 4.8,
+      "rain": 0.0,
+      "humidity": 48.4,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-13T02:00:00",
+      "temperature": 5.1,
+      "raw_temperature": 5.0,
+      "rain": 0.0,
+      "humidity": 47.2,
+      "wind_speed": 2.6,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
+    },
+    {
+      "time": "2026-12-13T03:00:00",
+      "temperature": 5.4,
+      "raw_temperature": 5.4,
+      "rain": 0.0,
+      "humidity": 48.1,
+      "wind_speed": 2.5,
+      "forecast_made": "2026-12-11T03:02:33.098601+01:00"
     }
   ]
 }
