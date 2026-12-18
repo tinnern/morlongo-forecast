@@ -1,35 +1,35 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-18T03:26:39.160081+01:00",
+    "last_update": "2026-12-18T09:52:41.416073+01:00",
     "history_days": 30,
-    "observation_count": 66
+    "observation_count": 67
   },
   "current": {
-    "time": "2026-12-18T03:26:39.160081+01:00",
+    "time": "2026-12-18T09:52:41.416073+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
-      "temperature": 8.8,
-      "humidity": 46,
-      "pressure": 1014.8,
-      "time_utc": 1797560749
+      "temperature": 8.7,
+      "humidity": 47,
+      "pressure": 1012.3,
+      "time_utc": 1797583581
     },
     "outdoor": {
-      "temperature": 3.8,
-      "humidity": 90,
-      "time_utc": 1797560701
+      "temperature": 2.4,
+      "humidity": 91,
+      "time_utc": 1797583567
     },
     "rain": {
-      "rain_1h": 1.515,
-      "rain_24h": 5.4,
-      "time_utc": 1797560746
+      "rain_1h": 1.8179999999999998,
+      "rain_24h": 15.3,
+      "time_utc": 1797583567
     },
     "wind": {
-      "wind_strength": 2,
-      "wind_angle": 90,
-      "gust_strength": 6,
-      "gust_angle": 186,
-      "time_utc": 1797560746
+      "wind_strength": 7,
+      "wind_angle": 290,
+      "gust_strength": 14,
+      "gust_angle": 326,
+      "time_utc": 1797583580
     }
   },
   "observations": [
@@ -1813,6 +1813,33 @@
         "gust_strength": 6,
         "gust_angle": 186,
         "time_utc": 1797560746
+      }
+    },
+    {
+      "time": "2026-12-18T09:52:41.416073+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 8.7,
+        "humidity": 47,
+        "pressure": 1012.3,
+        "time_utc": 1797583581
+      },
+      "outdoor": {
+        "temperature": 2.4,
+        "humidity": 91,
+        "time_utc": 1797583567
+      },
+      "rain": {
+        "rain_1h": 1.8179999999999998,
+        "rain_24h": 15.3,
+        "time_utc": 1797583567
+      },
+      "wind": {
+        "wind_strength": 7,
+        "wind_angle": 290,
+        "gust_strength": 14,
+        "gust_angle": 326,
+        "time_utc": 1797583580
       }
     }
   ]
