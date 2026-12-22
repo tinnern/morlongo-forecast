@@ -1,65 +1,38 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-22T08:06:08.951634+01:00",
+    "last_update": "2026-12-22T16:03:18.163504+01:00",
     "history_days": 30,
     "observation_count": 71
   },
   "current": {
-    "time": "2026-12-22T08:06:08.951634+01:00",
+    "time": "2026-12-22T16:03:18.163504+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
-      "temperature": 7.5,
-      "humidity": 52,
-      "pressure": 1004,
-      "time_utc": 1797923017
+      "temperature": 7.4,
+      "humidity": 51,
+      "pressure": 1006.6,
+      "time_utc": 1797951427
     },
     "outdoor": {
-      "temperature": 3.2,
-      "humidity": 70,
-      "time_utc": 1797923017
+      "temperature": 5.5,
+      "humidity": 72,
+      "time_utc": 1797951422
     },
     "rain": {
       "rain_1h": 0,
       "rain_24h": 0,
-      "time_utc": 1797923017
+      "time_utc": 1797951422
     },
     "wind": {
-      "wind_strength": 1,
-      "wind_angle": 345,
+      "wind_strength": 2,
+      "wind_angle": 111,
       "gust_strength": 5,
-      "gust_angle": 319,
-      "time_utc": 1797923017
+      "gust_angle": 199,
+      "time_utc": 1797951422
     }
   },
   "observations": [
-    {
-      "time": "2026-11-22T08:30:35.258402+01:00",
-      "station_name": "Morlongo 17 (Weather Station)",
-      "indoor": {
-        "temperature": 11.7,
-        "humidity": 49,
-        "pressure": 1010.4,
-        "time_utc": 1795332208
-      },
-      "outdoor": {
-        "temperature": 5.7,
-        "humidity": 84,
-        "time_utc": 1795332173
-      },
-      "rain": {
-        "rain_1h": 0.707,
-        "rain_24h": 0.9,
-        "time_utc": 1795332102
-      },
-      "wind": {
-        "wind_strength": 1,
-        "wind_angle": 350,
-        "gust_strength": 6,
-        "gust_angle": 339,
-        "time_utc": 1795332205
-      }
-    },
     {
       "time": "2026-11-22T16:42:57.265915+01:00",
       "station_name": "Morlongo 17 (Weather Station)",
@@ -1948,6 +1921,33 @@
         "gust_strength": 5,
         "gust_angle": 319,
         "time_utc": 1797923017
+      }
+    },
+    {
+      "time": "2026-12-22T16:03:18.163504+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 7.4,
+        "humidity": 51,
+        "pressure": 1006.6,
+        "time_utc": 1797951427
+      },
+      "outdoor": {
+        "temperature": 5.5,
+        "humidity": 72,
+        "time_utc": 1797951422
+      },
+      "rain": {
+        "rain_1h": 0,
+        "rain_24h": 0,
+        "time_utc": 1797951422
+      },
+      "wind": {
+        "wind_strength": 2,
+        "wind_angle": 111,
+        "gust_strength": 5,
+        "gust_angle": 199,
+        "time_utc": 1797951422
       }
     }
   ]
