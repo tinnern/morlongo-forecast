@@ -1,35 +1,35 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-24T22:37:55.684171+01:00",
+    "last_update": "2026-12-25T02:54:33.251339+01:00",
     "history_days": 30,
-    "observation_count": 73
+    "observation_count": 74
   },
   "current": {
-    "time": "2026-12-24T22:37:55.684171+01:00",
+    "time": "2026-12-25T02:54:33.251339+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
-      "temperature": 7.5,
+      "temperature": 7.6,
       "humidity": 50,
-      "pressure": 1018.7,
-      "time_utc": 1798147796
+      "pressure": 1018.5,
+      "time_utc": 1798163528
     },
     "outdoor": {
-      "temperature": 14.7,
-      "humidity": 38,
-      "time_utc": 1798147785
+      "temperature": 13.6,
+      "humidity": 45,
+      "time_utc": 1798163525
     },
     "rain": {
       "rain_1h": 0,
       "rain_24h": 0,
-      "time_utc": 1798147785
+      "time_utc": 1798163525
     },
     "wind": {
       "wind_strength": 4,
-      "wind_angle": 14,
-      "gust_strength": 6,
-      "gust_angle": 349,
-      "time_utc": 1798147791
+      "wind_angle": 139,
+      "gust_strength": 12,
+      "gust_angle": 203,
+      "time_utc": 1798163525
     }
   },
   "observations": [
@@ -2002,6 +2002,33 @@
         "gust_strength": 6,
         "gust_angle": 349,
         "time_utc": 1798147791
+      }
+    },
+    {
+      "time": "2026-12-25T02:54:33.251339+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 7.6,
+        "humidity": 50,
+        "pressure": 1018.5,
+        "time_utc": 1798163528
+      },
+      "outdoor": {
+        "temperature": 13.6,
+        "humidity": 45,
+        "time_utc": 1798163525
+      },
+      "rain": {
+        "rain_1h": 0,
+        "rain_24h": 0,
+        "time_utc": 1798163525
+      },
+      "wind": {
+        "wind_strength": 4,
+        "wind_angle": 139,
+        "gust_strength": 12,
+        "gust_angle": 203,
+        "time_utc": 1798163525
       }
     }
   ]

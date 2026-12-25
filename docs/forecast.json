@@ -3,115 +3,11 @@
     "location": "Morlongo",
     "lat": 46.021245,
     "lon": 8.239861,
-    "generated_at": "2026-12-24T22:37:57.382669+01:00",
+    "generated_at": "2026-12-25T02:54:38.961179+01:00",
     "model": "XGBoost station calibration / MeteoSwiss ICON-CH2",
-    "forecast_hours": 117
+    "forecast_hours": 113
   },
   "hourly": [
-    {
-      "time": "2026-12-24T23:00:00+01:00",
-      "raw": {
-        "temperature": 13.5,
-        "apparent_temperature": 8.9,
-        "humidity": 39.0,
-        "precipitation": 0.0,
-        "precipitation_probability": 0.0,
-        "wind_speed": 17.0,
-        "wind_gusts": 58.0,
-        "wind_direction": 201.0,
-        "cloud_cover": 86.0,
-        "pressure": 1019.7,
-        "weather_code": 3.0,
-        "vpd": 0.94,
-        "et0": 0.1,
-        "is_day": 0.0
-      },
-      "debiased": {
-        "temperature": 13.1,
-        "humidity": 45.9,
-        "wind_speed": 3.1,
-        "gust_speed": 12.8,
-        "rain": 0.0
-      }
-    },
-    {
-      "time": "2026-12-25T00:00:00+01:00",
-      "raw": {
-        "temperature": 14.2,
-        "apparent_temperature": 10.3,
-        "humidity": 37.0,
-        "precipitation": 0.0,
-        "precipitation_probability": 0.0,
-        "wind_speed": 11.5,
-        "wind_gusts": 39.2,
-        "wind_direction": 194.0,
-        "cloud_cover": 100.0,
-        "pressure": 1019.9,
-        "weather_code": 3.0,
-        "vpd": 1.03,
-        "et0": 0.07,
-        "is_day": 0.0
-      },
-      "debiased": {
-        "temperature": 13.6,
-        "humidity": 43.8,
-        "wind_speed": 3.1,
-        "gust_speed": 12.7,
-        "rain": 0.0
-      }
-    },
-    {
-      "time": "2026-12-25T01:00:00+01:00",
-      "raw": {
-        "temperature": 12.3,
-        "apparent_temperature": 9.0,
-        "humidity": 44.0,
-        "precipitation": 0.0,
-        "precipitation_probability": 0.0,
-        "wind_speed": 9.0,
-        "wind_gusts": 31.0,
-        "wind_direction": 254.0,
-        "cloud_cover": 100.0,
-        "pressure": 1020.3,
-        "weather_code": 3.0,
-        "vpd": 0.8,
-        "et0": 0.05,
-        "is_day": 0.0
-      },
-      "debiased": {
-        "temperature": 11.3,
-        "humidity": 49.3,
-        "wind_speed": 2.9,
-        "gust_speed": 11.5,
-        "rain": 0.0
-      }
-    },
-    {
-      "time": "2026-12-25T02:00:00+01:00",
-      "raw": {
-        "temperature": 12.5,
-        "apparent_temperature": 9.6,
-        "humidity": 43.0,
-        "precipitation": 0.0,
-        "precipitation_probability": 0.0,
-        "wind_speed": 5.8,
-        "wind_gusts": 25.2,
-        "wind_direction": 292.0,
-        "cloud_cover": 100.0,
-        "pressure": 1020.2,
-        "weather_code": 3.0,
-        "vpd": 0.82,
-        "et0": 0.03,
-        "is_day": 0.0
-      },
-      "debiased": {
-        "temperature": 11.7,
-        "humidity": 48.9,
-        "wind_speed": 2.6,
-        "gust_speed": 10.2,
-        "rain": 0.0
-      }
-    },
     {
       "time": "2026-12-25T03:00:00+01:00",
       "raw": {
@@ -652,7 +548,7 @@
       },
       "debiased": {
         "temperature": 12.3,
-        "humidity": 61.0,
+        "humidity": 59.5,
         "wind_speed": 3.1,
         "gust_speed": 11.7,
         "rain": 0.0
@@ -677,8 +573,8 @@
         "is_day": 0.0
       },
       "debiased": {
-        "temperature": 12.1,
-        "humidity": 60.5,
+        "temperature": 12.2,
+        "humidity": 58.9,
         "wind_speed": 3.1,
         "gust_speed": 11.8,
         "rain": 0.0
@@ -704,7 +600,7 @@
       },
       "debiased": {
         "temperature": 12.0,
-        "humidity": 60.1,
+        "humidity": 58.6,
         "wind_speed": 2.9,
         "gust_speed": 11.1,
         "rain": 0.0
@@ -730,7 +626,7 @@
       },
       "debiased": {
         "temperature": 11.4,
-        "humidity": 61.7,
+        "humidity": 60.1,
         "wind_speed": 2.6,
         "gust_speed": 9.7,
         "rain": 0.0
@@ -1276,7 +1172,7 @@
       },
       "debiased": {
         "temperature": 5.0,
-        "humidity": 82.6,
+        "humidity": 81.3,
         "wind_speed": 2.3,
         "gust_speed": 8.0,
         "rain": 0.0
@@ -1302,7 +1198,7 @@
       },
       "debiased": {
         "temperature": 4.5,
-        "humidity": 82.7,
+        "humidity": 81.4,
         "wind_speed": 2.1,
         "gust_speed": 7.4,
         "rain": 0.0
@@ -1328,7 +1224,7 @@
       },
       "debiased": {
         "temperature": 4.4,
-        "humidity": 83.5,
+        "humidity": 82.1,
         "wind_speed": 2.2,
         "gust_speed": 8.6,
         "rain": 0.0
@@ -1354,7 +1250,7 @@
       },
       "debiased": {
         "temperature": 4.2,
-        "humidity": 83.4,
+        "humidity": 82.1,
         "wind_speed": 2.2,
         "gust_speed": 7.6,
         "rain": 0.0
