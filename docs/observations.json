@@ -1,35 +1,35 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-26T02:50:02.145489+01:00",
+    "last_update": "2026-12-26T09:44:40.666752+01:00",
     "history_days": 30,
-    "observation_count": 75
+    "observation_count": 76
   },
   "current": {
-    "time": "2026-12-26T02:50:02.145489+01:00",
+    "time": "2026-12-26T09:44:40.666752+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
-      "temperature": 9,
-      "humidity": 53,
-      "pressure": 1027.6,
-      "time_utc": 1798249547
+      "temperature": 9.1,
+      "humidity": 52,
+      "pressure": 1029.7,
+      "time_utc": 1798274355
     },
     "outdoor": {
-      "temperature": 7.2,
-      "humidity": 65,
-      "time_utc": 1798249504
+      "temperature": 5.6,
+      "humidity": 73,
+      "time_utc": 1798274319
     },
     "rain": {
       "rain_1h": 0,
       "rain_24h": 0,
-      "time_utc": 1798249542
+      "time_utc": 1798274345
     },
     "wind": {
       "wind_strength": 2,
-      "wind_angle": 60,
-      "gust_strength": 6,
+      "wind_angle": 70,
+      "gust_strength": 5,
       "gust_angle": 90,
-      "time_utc": 1798249542
+      "time_utc": 1798274351
     }
   },
   "observations": [
@@ -2056,6 +2056,33 @@
         "gust_strength": 6,
         "gust_angle": 90,
         "time_utc": 1798249542
+      }
+    },
+    {
+      "time": "2026-12-26T09:44:40.666752+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 9.1,
+        "humidity": 52,
+        "pressure": 1029.7,
+        "time_utc": 1798274355
+      },
+      "outdoor": {
+        "temperature": 5.6,
+        "humidity": 73,
+        "time_utc": 1798274319
+      },
+      "rain": {
+        "rain_1h": 0,
+        "rain_24h": 0,
+        "time_utc": 1798274345
+      },
+      "wind": {
+        "wind_strength": 2,
+        "wind_angle": 70,
+        "gust_strength": 5,
+        "gust_angle": 90,
+        "time_utc": 1798274351
       }
     }
   ]
