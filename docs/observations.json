@@ -1,35 +1,35 @@
 {
   "meta": {
     "station_name": "Morlongo 17 (Weather Station)",
-    "last_update": "2026-12-31T22:54:16.437488+01:00",
+    "last_update": "2027-01-01T03:47:34.015984+01:00",
     "history_days": 30,
-    "observation_count": 84
+    "observation_count": 85
   },
   "current": {
-    "time": "2026-12-31T22:54:16.437488+01:00",
+    "time": "2027-01-01T03:47:34.015984+01:00",
     "station_name": "Morlongo 17 (Weather Station)",
     "indoor": {
       "temperature": 21.8,
-      "humidity": 37,
-      "pressure": 1004.8,
-      "time_utc": 1798753920
+      "humidity": 35,
+      "pressure": 1006,
+      "time_utc": 1798771451
     },
     "outdoor": {
       "temperature": 3.4,
-      "humidity": 69,
-      "time_utc": 1798753895
+      "humidity": 64,
+      "time_utc": 1798771429
     },
     "rain": {
       "rain_1h": 0,
-      "rain_24h": 3.7,
-      "time_utc": 1798753908
+      "rain_24h": 0,
+      "time_utc": 1798771442
     },
     "wind": {
-      "wind_strength": 6,
-      "wind_angle": 310,
-      "gust_strength": 13,
-      "gust_angle": 302,
-      "time_utc": 1798753915
+      "wind_strength": 4,
+      "wind_angle": 341,
+      "gust_strength": 12,
+      "gust_angle": 323,
+      "time_utc": 1798771449
     }
   },
   "observations": [
@@ -2299,6 +2299,33 @@
         "gust_strength": 13,
         "gust_angle": 302,
         "time_utc": 1798753915
+      }
+    },
+    {
+      "time": "2027-01-01T03:47:34.015984+01:00",
+      "station_name": "Morlongo 17 (Weather Station)",
+      "indoor": {
+        "temperature": 21.8,
+        "humidity": 35,
+        "pressure": 1006,
+        "time_utc": 1798771451
+      },
+      "outdoor": {
+        "temperature": 3.4,
+        "humidity": 64,
+        "time_utc": 1798771429
+      },
+      "rain": {
+        "rain_1h": 0,
+        "rain_24h": 0,
+        "time_utc": 1798771442
+      },
+      "wind": {
+        "wind_strength": 4,
+        "wind_angle": 341,
+        "gust_strength": 12,
+        "gust_angle": 323,
+        "time_utc": 1798771449
       }
     }
   ]
